@@ -1,0 +1,13 @@
+# Local alarm data
+alarms.json
+Git/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
